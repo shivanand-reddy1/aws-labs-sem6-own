@@ -6,6 +6,7 @@ This repository contains AWS lab materials and exercises for Semester 6.
 
 - **AWS_Lab1.pdf** - Lab 1 documentation
 - **AWS_Lab2.pdf** - Lab 2 documentation
+- **AWS_Lab3.pdf** - Lab 3 documentation
 
 ## Overview
 
